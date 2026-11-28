@@ -1,85 +1,143 @@
-<link rel="stylesheet" href="styles/rafting.css" />
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-US">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <meta
-      name="description"
-      content="Discover our rafting company, our history, and exciting white water rafting adventures."
-    />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact White Water Rafting to ask questions, make reservations, and learn more about our exciting rafting adventures.">
+  <meta name="author" content="Morris Ayivi">
+  <title>Contact Us | White Water Rafting</title>
+  <link rel="stylesheet" href="styles/rafting.css">
+</head>
 
-    <meta name="author" content="Morris Ayivi" />
+<body>
 
-    <title>About Us | White Water Rafting</title>
+  <header>
+    <img src="images/logo.png" alt="White Water Rafting Logo">
 
-    <link rel="stylesheet" href="styles/rafting.css" />
-  </head>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="trips.html">Trips</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
 
-  <body>
-    <header>
-      <img src="images/logo.png" alt="White Water Rafting Logo" />
+  <main>
 
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="trips.html">Trips</a>
-        <a href="contact.html">Contact Us</a>
-      </nav>
-    </header>
+    <h1>Contact Us</h1>
 
-    <main>
-      <div class="hero">
-        <img
-          src="images/rafting2.jpg"
-          alt="People enjoying white water rafting"
-        />
+    <section class="company-info">
+      <h2>Get in Touch With Us</h2>
 
-        <h1>White Water Rafting</h1>
+      <p><strong>Address:</strong> Accra, Ghana</p>
+      <p><strong>Phone:</strong> +233 20 000 0000</p>
+      <p><strong>Email:</strong> info@whiteriverrafting.com</p>
 
-        <article>
-          <img src="images/rafting1.jpg" alt="Happy rafting customer" />
+      <iframe src="https://maps.google.com/maps?q=Accra%20Ghana&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="300" title="Map showing Accra, Ghana">
+      </iframe>
+    </section>
 
-          <p>
-            Our mission is to provide exciting and safe rafting experiences for
-            everyone. We believe adventure brings people together and creates
-            unforgettable memories.
-          </p>
-        </article>
+    <section class="employees">
+      <h2>Meet Our Team</h2>
+
+      <div class="employee-gallery">
+
+        <figure>
+          <img src="images/rafting1.jpg" alt="Rafting team member">
+          <figcaption>
+            Morris Ayivi – Company Manager
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/rafting2.jpg" alt="Rafting guide">
+          <figcaption>
+            John Smith – Head Rafting Guide
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/rafting3.jpg" alt="Customer service team member">
+          <figcaption>
+            Mary Johnson – Customer Service Officer
+          </figcaption>
+        </figure>
+
       </div>
+    </section>
 
-      <section>
-        <h2>History</h2>
+    <section class="contact-form">
+      <h2>Send Us a Message</h2>
 
-        <p>
-          Our rafting company was established with a passion for adventure and a
-          love for nature. Over the years, we have helped many people enjoy
-          exciting river adventures while creating unforgettable memories.
-        </p>
-      </section>
+      <form action="#" method="get">
 
-      <section>
-        <h2>Adventure Awaits You!</h2>
-      </section>
-    </main>
+        <div>
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" required>
+        </div>
 
-    <footer>
-      <p>Copyright © 2026 White Water Rafting | Morris Ayivi</p>
+        <div>
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
 
-      <nav class="socialmedia">
-        <a href="https://facebook.com">
-          <img src="images/facebook.svg" alt="Facebook" />
-        </a>
+        <fieldset>
+          <legend>Purpose of Message:</legend>
 
-        <a href="https://linkedin.com">
-          <img src="images/linkedin.svg" alt="LinkedIn" />
-        </a>
+          <label>
+            <input type="radio" name="purpose" value="general" required>
+            General Inquiry
+          </label>
 
-        <a href="https://instagram.com">
-          <img src="images/instagram.svg" alt="Instagram" />
-        </a>
-      </nav>
-    </footer>
-  </body>
+          <label>
+            <input type="radio" name="purpose" value="reservation">
+            Reservation Question
+          </label>
+
+          <label>
+            <input type="radio" name="purpose" value="suggestion">
+            Website Suggestion
+          </label>
+        </fieldset>
+
+        <div>
+          <label for="message">Your Message:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <div>
+          <label for="subscribe">
+            <input type="checkbox" id="subscribe" name="subscribe">
+            Please subscribe me to the monthly newsletter
+          </label>
+        </div>
+
+        <button type="submit">Send Message</button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Copyright © 2026 White Water Rafting | Morris Ayivi</p>
+
+    <nav class="socialmedia">
+      <a href="https://facebook.com">
+        <img src="images/facebook.svg" alt="Facebook">
+      </a>
+
+      <a href="https://linkedin.com">
+        <img src="images/linkedin.svg" alt="LinkedIn">
+      </a>
+
+      <a href="https://instagram.com">
+        <img src="images/instagram.svg" alt="Instagram">
+      </a>
+    </nav>
+  </footer>
+
+</body>
+
 </html>
