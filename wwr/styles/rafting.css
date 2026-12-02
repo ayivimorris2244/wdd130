@@ -425,7 +425,6 @@ footer p {
 /* ============================= */
 
 @media screen and (max-width: 600px) {
-
   header {
     flex-direction: column;
     gap: 10px;
@@ -473,5 +472,149 @@ footer p {
     gap: 10px;
     text-align: center;
   }
+}
 
+.hero {
+  position: relative;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.hero h1 {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 30px;
+}
+
+.home-card {
+  text-align: center;
+}
+
+.home-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.newsletter {
+  text-align: center;
+  padding: 30px;
+  background-color: #f4a261;
+}
+
+.newsletter form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.newsletter input {
+  padding: 10px;
+}
+
+.newsletter button {
+  padding: 12px;
+  background-color: #055a05;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.trips-call {
+  text-align: center;
+  padding: 35px;
+}
+
+.trips-call a {
+  display: inline-block;
+  background-color: #055a05;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.trip-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 30px;
+}
+
+.trip {
+  border: 1px solid #ccc;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.trip img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 700px) {
+  .trip-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.trip-table {
+  padding: 30px;
+  text-align: center;
+}
+
+.trip-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.trip-table th,
+.trip-table td {
+  border: 1px solid #264653;
+  padding: 15px;
+}
+
+.trip-table th {
+  background-color: #055a05;
+  color: white;
+}
+
+.trip-table tr:nth-child(even) {
+  background-color: #f4a261;
+}
+
+.contact-call {
+  text-align: center;
+  padding: 35px;
+}
+
+.contact-call a {
+  display: inline-block;
+  background-color: #055a05;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
 }
