@@ -1,0 +1,139 @@
+<<<<<<< HEAD
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+}
+
+header,
+=======
+/* Universal Selector */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header,
+grid,
+>>>>>>> 5080548ed50b985ccf7513ef0fde597506d54026
+footer {
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+nav {
+  background-color: steelblue;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+<<<<<<< HEAD
+  /*shorthand for white and #ffffff*/
+
+}
+
+main {
+  max-width: 640px;
+}
+
+h1 {
+  border-bottom: 1px solid #222;
+}
+
+aside {
+  width: 300px;
+  margin: 10px;
+  border: 1px solid rgb(0 0 0 / 0.2);
+  padding: 1rem;
+  background-color: #eee;
+  color: #333;
+=======
+  /* shorthand for white */
+}
+
+.grid {
+  display: grid;
+  align-items: center;
+}
+
+main {
+  grid-column: 2/3;
+  margin: 1rem;
+}
+
+aside {
+  width: 20rem;
+  position: relative;
+  grid-column: 1/2;
+  grid-row: 1/2;
+}
+
+/* Main Content */
+main {
+  max-width: 640px;
+}
+
+h1 {
+  border-bottom: 1px solid #222;
+}
+
+/* Aside */
+aside {
+  width: 300px;
+>>>>>>> 5080548ed50b985ccf7513ef0fde597506d54026
+  text-align: center;
+  position: relative;
+}
+
+/* Aside Image */
+aside img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Ghana Heading */
+aside h2 {
+  position: absolute;
+  top: 47px;
+  left: 150px;
+}
+
+/* Profile Image */
+main img {
+  width: 110px;
+  height: auto;
+  float: top rights;
+}
+
+/* Paragraph */
+p {
+  padding: 0;
+}
+
+/* Footer */
+footer {
+  margin-top: 150px;
+  border-top: 1px solid #000;
+  text-align: center;
+}
+
+/* Class Selectors */
+.box {
+  margin: 1rem;
+  border: 1px solid rgb(0 0 0 / 10%);
+  padding: 1rem;
+  background-color: #ddd;
+  color: #000;
+}

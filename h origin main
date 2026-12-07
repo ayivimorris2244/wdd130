@@ -1,0 +1,6 @@
+[33mece834a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Add initial HTML structure and styles for trips page; update rafting.css for layout and responsiveness
+ wdd130                 |   1 [31m-[m
+ wrr/index.html         | 112 [32m+++++++++++++++++++++++++++++++++++++[m
+ wrr/styles/rafting.css | 145 [32m+++++++++++++++++++++++++++++++++++++++++++++++[m[31m-[m
+ wrr/trips.html         | 147 [32m+++++++++++++++++++++++++++++++++++++++++++++++++[m
+ 4 files changed, 403 insertions(+), 2 deletions(-)
